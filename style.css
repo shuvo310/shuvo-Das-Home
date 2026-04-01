@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+body{
+    background-color: #FFFEFA;
+}
+/* hero section */
+
+#hero{
+    background-image: url("image/Hero-bg.png");
+    margin-bottom: 100px;
+}
+.conteiner{
+     width: 87.5%;
+     margin: 0 auto;
+}
+#secend-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-right: 20px;
+}
+
+.header h1{
+    font-size: 56px;
+    font-weight: bold; 
+}
+.header h1 span{
+    color: #872BFF;
+}
+.header p{
+    color: #8A8A8A;
+    margin: 50px auto;
+    font-size: 18px;
+    line-height: 30px;
+}
+/* comon button */
+.btn{
+    background-color: #872BFF;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 20px 25px;
+    border-radius: 25px;
+    border: none;
+    box-shadow: 0px 11px 30px 0 #8C8C8C;
+    cursor: pointer;
+}
+.btn-cv{
+    margin-left: 20px;
+    background-color: #ffffff;
+    border: 1px solid #872BFF;
+    border-radius: 25px;
+    color: black;
+    font-size: 14px;
+    padding: 20px 25px;
+    box-shadow: 0px 11px 30px 0 #8C8C8C;
+    cursor: pointer;
+}
+.hero-img img{
+    width: 500px;
+    vertical-align: middle;
+}
+
+/* slill section */
+
+.heading{
+    text-align: center;
+    font-weight: bold;
+    height: 99px;
+    margin-bottom: 60px;
+}
+.heading h4{
+    font-size: 24px;
+    letter-spacing: 30%;
+    color: #6A14DA;
+}
+.heading h2{
+    font-size: 44px;
+    height: 55px;
+    color: black;
+}
+/* box design  */
+.skill-section{
+    display: flex;
+    justify-content: space-between;
+    height: 1395px;
+    flex-wrap: wrap;
+}
+.box-card{
+    width: 364px;
+    height: 372px;
+    background-color: #ffffff;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0px 4px 4px #00000025;
+    border-radius: 15px;
+}
+.box-card *{
+    margin-bottom: 20px;
+}
+.box-card h3{
+    line-height: 36px;
+    color: #0D1321;
+    font-weight: bolder;
+    font-size: 26px;
+    margin-top: 24px;
+}
+.box-card p{
+    font-size: 16px;
+    color: #0D1321;
+    line-height: 26px;
+    opacity: 70%;
+}
+.box-card a{
+    color: #0D1321;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* project section  */
+#project{
+    margin-bottom: 100px;
+}
+.box-design{
+    height: 396px;
+    border: 1px solid #872BFF;
+    background-color: #ffffff;
+    border-radius: 24px;
+    margin-top: 60px;
+    padding: 45px;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 30px;
+}
+.box-design:nth-child(3){
+    flex-direction: row-reverse;
+}
+.box-container img{
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+}
+.main-box{
+    width: 730px;
+    height: 240px;
+}
+
+.main-box h3{
+    color: #0E0E0E;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.main-box p{
+    line-height: 24px;
+    color: #0E0E0E70;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+/* experience section */
+
+#experience{
+    height: 581px;
+    background-color: #ffffff;
+    margin-bottom: 156px;
+}
+
+.main-div{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 45px;
+}
+.child{
+    width: 240px;
+    height: 144px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 5px 0px #0E0E0E25;
+    border-radius: 10px;
+    padding: 40px;
+}
+.child:nth-child(3){
+    width: 272px;
+}
+.child:nth-child(4){
+    width: 256px;
+}
+.child:nth-child(6){
+    width: 304px;
+}
+.explore-now{
+    margin-left: 460px;
+}
+
+/* footer */
+
+#footer{
+    background-color: #ffffff;
+    display: flex;
+    height: 60px;
+}
+#footer p{
+    color: #5B5757;
+    margin-right: 800px;
+}
+#footer a{
+    margin: 10px;
+}
+.footer-last {
+    text-align: right;
+}
+
+.btn:hover{
+    background-color: #4834d4;
+}
